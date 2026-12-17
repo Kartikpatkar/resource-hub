@@ -72,6 +72,12 @@
   Tags: video, ai, editing
   Notes: AI-powered video creation from text content.
 
+- SpokesX Video Tools
+  Link: https://www.spokesx.com/tools
+  Category: Tool
+  Tags: video, captions, ai, media
+  Notes: Free browser-local 9:16 safe-zone, spoken script timing, and SRT/WebVTT subtitle readability checkers with no login required.
+
 - ElevenLabs
   Link: https://elevenlabs.io/
   Category: Tool
