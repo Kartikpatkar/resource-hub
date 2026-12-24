@@ -79,3 +79,9 @@
   Category: Documentation
   Tags: api, gaming, stats, reference
   Notes: Reference site and API resources for Clash Royale data, decks, and card insights.
+
+- Health Vietnam Clinical & MCP Endpoints
+  Link: https://github.com/healthvietnam/healthvietnam.com
+  Category: Documentation
+  Tags: mcp, healthcare, open-data, clinical-tools
+  Notes: Zero-auth read-only Remote MCP endpoint (https://healthvietnam.com/mcp, 12 tools), 60 browser-private clinical calculators, 52 evidence-based health quizzes, 134,700+ Vietnam medical & BHYT facilities, and 5 installable SKILL.md skills (educational reference only, Zero-PHI).
